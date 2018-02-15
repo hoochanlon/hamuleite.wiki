@@ -4,7 +4,7 @@
 </a>
 
 ## 排版约定
- * <samp>格式化字体代表维护情况并不稳定</samp>
+ * <samp>格式化字体表示可能需要走代理通道</samp>
 ### 谷歌镜像站点  
  * [谷歌学术镜像<i>_google</i>学术搜索导航](http://ac.scmor.com/)
  * [<i>google</i>镜像站](https://google.jiongjun.cc/)
@@ -39,7 +39,7 @@
   <dd><a href="www.speeder.club"><i>www.speeder.club</i></a></dd>
   <dd><a href="http://uuxn.com"><i>http://uuxn.com</i></a></dd>
   <dd><a href="https://coderschool.cn"><i>https://coderschool.cn</i></a></dd>
-  <dd><a href="https://doub.io" title="已添加格式化标签">https://doub.io</a></dd>
+  <dd><a href="https://doub.io" title="**警告：****由于政策GFW限制原因不能正常访问**">https://doub.io</a></dd>
 </dl>  
 
 ## 关于鸣谢github用户的项目
