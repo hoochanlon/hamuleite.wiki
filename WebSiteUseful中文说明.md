@@ -39,7 +39,7 @@
   <dd><a href="www.speeder.club"><i>www.speeder.club</i></a></dd>
   <dd><a href="http://uuxn.com"><i>http://uuxn.com</i></a></dd>
   <dd><a href="https://coderschool.cn"><i>https://coderschool.cn</i></a></dd>
-<dd><a href="https://doub.io"><smap><i>https://doub.io</i></smap></a></dd>
+<dd><a href="https://doub.io"><i><smap>https://doub.io</smap></i></a></dd>
 </dl>  
 
 ## 关于鸣谢github用户的项目
