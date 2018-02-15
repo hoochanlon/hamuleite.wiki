@@ -39,7 +39,7 @@
   <dd><a href="www.speeder.club"><i>www.speeder.club</i></a></dd>
   <dd><a href="http://uuxn.com"><i>http://uuxn.com</i></a></dd>
   <dd><a href="https://coderschool.cn"><i>https://coderschool.cn</i></a></dd>
-  <dd><smap><a href="https://doub.io">https://doub.io</a></smap></dd>
+  <dd><smap><a href="https://doub.io">https://doub.io</a></smap></dd>(已格式化字体但wiki并未显示效果)
 </dl>  
 
 ## 关于鸣谢github用户的项目
