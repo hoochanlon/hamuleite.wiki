@@ -15,7 +15,7 @@
 * <samp>[作者qiqiblog](http://wall.qiqiblog.cn/)</samp>
 ### 脸书镜像站点
 * [作者<i>aploium</i>提供的站点](https://fb.zmirrordemo.com)(功能不完全，满足基本使用)
-### twitter镜像站点
+### 推特镜像站点
 * [作者<i>aploium</i>提供的站点](https://t-pc.zmirrordemo.com/)
 ### 免费虚拟电话站点
 * <i>[freeonlinephone](https://www.freeonlinephone.org/)</i>
