@@ -33,9 +33,9 @@
   <dd><b>Aploium</b></dd>
   <dd><b>Alvin9999</b></dd>
   <dt>站点：</dt>
-  <dd>[speeder](www.speeder.club)</dd>
-  <dd>[uuxn](http://uuxn.com/)</dd>
-  <dd>[coderschool](https://coderschool.cn/)</dd>
+  <dd><a href="www.speeder.club">www.speeder.club</a></dd>
+  <dd>http://uuxn.com</dd>
+  <dd>https://coderschool.cn</dd>
 </dl>  
 
 ## 关于鸣谢github用户的项目
