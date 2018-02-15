@@ -15,7 +15,7 @@
 ### 油管镜像站点
 * [作者<i>aploium</i>提供的站点](https://ytb-pc.zmirrordemo.com/)（需要访问权限）
 * [作者<i>speeder</i>站点](https://youtube.speeder.cf/) （登陆密码和账号都是speeder.club）
-* <samp>[作者qiqiblog](http://wall.qiqiblog.cn/)</samp>
+* <samp>[作者qiqiblog](http://wall.qiqiblog.cn/)</samp>（有时需要访问权限）
 ### 脸书镜像站点
 * [作者<i>aploium</i>提供的站点](https://fb.zmirrordemo.com)(功能不完全，满足基本使用)
 ### 推特镜像站点
