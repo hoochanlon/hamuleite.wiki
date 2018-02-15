@@ -1,5 +1,5 @@
 <img src="https://img.shields.io/badge/build-passing-green.svg" title="如果有好的镜像站点可以推荐来">
-<a  href="mailto:loremwalker@outlook.com">
+<a  href="mailto:loremwalker@hotmail.com">
 <img src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1%E8%81%94%E7%B3%BB%E4%BD%9C%E8%80%85-outlook-blue.svg">
 </a>
 
