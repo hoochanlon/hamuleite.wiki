@@ -3,7 +3,7 @@
 ## 排版约定
  * <samp>格式化字体代表维护情况并不稳定</samp>
 ### 谷歌镜像站点  
- * <i>[谷歌学术镜像_google学术搜索导航](http://ac.scmor.com/)</i>
+ * [谷歌学术镜像<i>_google</i>学术搜索导航](http://ac.scmor.com/)
  * <i>[google镜像站](https://google.jiongjun.cc/)</i>
  * <samp>[谷歌镜像大吉大利](https://guge.db233.ml/)</samp>
  * <i>[作者aploium提供的站点](https://g.zmirrordemo.com)</i>
