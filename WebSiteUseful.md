@@ -4,19 +4,19 @@
  * <samp>格式化字体代表维护情况并不稳定</samp>
 ### 谷歌镜像站点  
  * [谷歌学术镜像<i>_google</i>学术搜索导航](http://ac.scmor.com/)
- * <i>[google镜像站](https://google.jiongjun.cc/)</i>
+ * [<i>google</i>镜像站](https://google.jiongjun.cc/)
  * <samp>[谷歌镜像大吉大利](https://guge.db233.ml/)</samp>
- * <i>[作者aploium提供的站点](https://g.zmirrordemo.com)</i>
- * <i>[作者codeschool.cn提供的站点](https://www.gotype.tk/)</i>
+ * [作者<i>aploium</i>提供的站点](https://g.zmirrordemo.com)
+ * [作者<i>codeschool.cn</i>提供的站点](https://www.gotype.tk/)
  
-### YouToBe镜像站点
-* <i>[作者aploium提供的站点](https://ytb-pc.zmirrordemo.com/)（需要访问权限）</i>
-* <i>[作者speeder站点](https://youtube.speeder.cf/) （登陆密码和账号都是speeder.club）</i>
+### 油管镜像站点
+* [作者<i>aploium</i>提供的站点](https://ytb-pc.zmirrordemo.com/)（需要访问权限）
+* [作者<i>speeder</i>站点](https://youtube.speeder.cf/) （登陆密码和账号都是speeder.club）
 * <samp>[作者qiqiblog](http://wall.qiqiblog.cn/)</samp>
-### facebook镜像站点
-* <i>[作者aploium提供的站点](https://fb.zmirrordemo.com)(功能不完全，满足基本使用)</i>
+### 脸书镜像站点
+* [作者<i>aploium</i>提供的站点](https://fb.zmirrordemo.com)(功能不完全，满足基本使用)
 ### twitter镜像站点
-* <i>[作者aploium提供的站点](https://t-pc.zmirrordemo.com/)</i>
+* [作者<i>aploium</i>提供的站点](https://t-pc.zmirrordemo.com/)
 ### 免费虚拟电话站点
 * <i>[freeonlinephone](https://www.freeonlinephone.org/)</i>
 * <i>[receivesmsonline](https://www.receivesmsonline.net/)</i>
