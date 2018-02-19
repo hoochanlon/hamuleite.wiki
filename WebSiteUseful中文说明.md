@@ -30,6 +30,9 @@
 * <i>[chacuo](http://24mail.chacuo.net/)</i>
 * <i>[10minutemail](https://10minutemail.org/)</i>
 * <i>[bccto.me](http://www.bccto.me)</i>
+### 百度文库免券下载站点
+* [YHI](https://shui.azurewebsites.net/bdwk/)
+* [爱文件](http://aiwenjian.com/)
 ## 鸣谢
 <dl>
   <dt>github用户：</dt>
@@ -41,7 +44,6 @@
   <dd><a href="https://coderschool.cn"><i>https://coderschool.cn</i></a></dd>
   <dd><a href="https://doub.io" title="404 not found">https://doub.io</a></dd>
 </dl>  
-
 ## 关于鸣谢github用户的项目
 * <i>https://github.com/aploium/zmirror</i>
 * <i>https://github.com/Alvin9999/new-pac/</i>
