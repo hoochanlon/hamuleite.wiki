@@ -30,7 +30,12 @@
 * <i>[chacuo](http://24mail.chacuo.net/)</i>
 * <i>[10minutemail](https://10minutemail.org/)</i>
 * <i>[bccto.me](http://www.bccto.me)</i>
-### 书籍搜索/下载站点
+### 音乐下载站点
+* [beemp3s](http://beemp3s.org/)
+* [SoundCouldMp3](https://soundcloudmp3.org/zh)
+* [51ape](http://www.51ape.com/)
+
+### 书籍下载站点
 * [epubee](http://cn.epubee.com/books/)
 * [苦瓜书盘](https://kgbook.com/)
 * [鸠摩搜书](https://www.jiumodiary.com/)
