@@ -30,6 +30,13 @@
 * <i>[chacuo](http://24mail.chacuo.net/)</i>
 * <i>[10minutemail](https://10minutemail.org/)</i>
 * <i>[bccto.me](http://www.bccto.me)</i>
+### 书籍搜索/下载站点
+* [epubee](http://cn.epubee.com/books/)
+* [苦瓜书盘](https://kgbook.com/)
+* [鸠摩搜书](https://www.jiumodiary.com/)
+* [gutenberg](http://www.gutenberg.org/)
+* [周读](http://ireadweek.com/index.php)
+* [sobooks](https://sobooks.cc/)
 ### 百度文库免券下载站点
 * [YHI](https://shui.azurewebsites.net/bdwk/)
 * [爱文件](http://aiwenjian.com/)
