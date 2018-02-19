@@ -30,20 +30,26 @@
 * <i>[chacuo](http://24mail.chacuo.net/)</i>
 * <i>[10minutemail](https://10minutemail.org/)</i>
 * <i>[bccto.me](http://www.bccto.me)</i>
-### 音乐下载站点
-* [beemp3s](http://beemp3s.org/)
-* [SoundCouldMp3](https://soundcloudmp3.org/zh)
-* [51ape](http://www.51ape.com/)
+### 免费电影观看站点
+* <i>[123movieshub](https://123movieshub.to/)</i>
+* <i>[genvideos](https://genvideos.org/)</i>
+* <i>[77yingshi](http://www.77yingshi.top/)</i>
+* <i>[ihd.me](http://ihd.me/)</i>
 
-### 书籍下载站点
-* [epubee](http://cn.epubee.com/books/)
-* [苦瓜书盘](https://kgbook.com/)
-* [鸠摩搜书](https://www.jiumodiary.com/)
-* [gutenberg](http://www.gutenberg.org/)
-* [周读](http://ireadweek.com/index.php)
-* [sobooks](https://sobooks.cc/)
+### 免费音乐下载站点
+* <i>[beemp3s](http://beemp3s.org/)</i>
+* <i>[SoundCouldMp3](https://soundcloudmp3.org/zh)</i>
+* <i>[51ape](http://www.51ape.com/)</i>
+
+### 免费书籍下载站点
+* <i>[epubee](http://cn.epubee.com/books/)</i>
+* <i>[苦瓜书盘](https://kgbook.com/)</i>
+* <i>[鸠摩搜书](https://www.jiumodiary.com/)</i>
+* <i>[gutenberg](http://www.gutenberg.org/)</i>
+* <i>[周读](http://ireadweek.com/index.php)</i>
+* <i>[sobooks](https://sobooks.cc/)</i>
 ### 百度文库免券下载站点
-* [YHI](https://shui.azurewebsites.net/bdwk/)
+* <i>[YHI](https://shui.azurewebsites.net/bdwk/)</i>
 * [爱文件](http://aiwenjian.com/)
 ## 鸣谢
 <dl>
