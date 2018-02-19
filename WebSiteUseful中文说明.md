@@ -61,6 +61,7 @@
   <dd><a href="http://uuxn.com"><i>http://uuxn.com</i></a></dd>
   <dd><a href="https://coderschool.cn"><i>https://coderschool.cn</i></a></dd>
   <dd><a href="https://doub.io" title="404 not found">https://doub.io</a></dd>
+ <dd><a href="http://allenlow.com/blog">http://allenlow.com/blog</a></dd>
 </dl> 
  
 ## 关于鸣谢github用户的项目  
