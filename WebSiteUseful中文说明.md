@@ -55,7 +55,6 @@
 <dl>
   <dt>github用户：</dt>
   <dd><b>Aploium</b></dd>
-  <dd><b>Alvin9999</b></dd>
   <dt>站点：</dt>
   <dd><a href="www.speeder.club"><i>www.speeder.club</i></a></dd>
   <dd><a href="http://uuxn.com"><i>http://uuxn.com</i></a></dd>
@@ -66,4 +65,3 @@
  
 ## 关于鸣谢github用户的项目  
 * <i>https://github.com/aploium/zmirror</i>
-* <i>https://github.com/Alvin9999/new-pac/</i>
