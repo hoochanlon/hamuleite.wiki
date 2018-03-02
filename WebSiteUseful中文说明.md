@@ -22,9 +22,10 @@
 * [作者<i>aploium</i>提供的站点](https://t-pc.zmirrordemo.com/)
 
 #### ss/ssr分享站点
-* [科学上网](http://i.wuw.red)
-* [逗比](https://doub.io)(网站有镜像站点)
-* [ssrshare](https://www.ssrshare.com)(需注册查看)
+* [科学上网](http://i.wuw.red) （屏蔽了轮子的不健康宣传）
+* [我爱酸酸乳](http://www.ssr.blue/)
+* [逗比](https://doub.io) (网站有镜像站点)
+* [ssrshare](https://www.ssrshare.com) (需注册查看)
 
 #### 免费虚拟电话站点
 * <i>[freeonlinephone](https://www.freeonlinephone.org/)</i>
@@ -49,11 +50,14 @@
 
 #### 免费书籍下载站点
 * <i>[epubee](http://cn.epubee.com/books/)</i>
-* <i>[苦瓜书盘](https://kgbook.com/)</i>
-* <i>[鸠摩搜书](https://www.jiumodiary.com/)</i>
+* [苦瓜书盘](https://kgbook.com/)
+* [鸠摩搜书](https://www.jiumodiary.com/)
 * <i>[gutenberg](http://www.gutenberg.org/)</i>
-* <i>[周读](http://ireadweek.com/index.php)</i>
+* [周读](http://ireadweek.com/index.php)
 * <i>[sobooks](https://sobooks.cc/)</i>
 #### 百度文库免券下载站点
 * <i>[YHI](https://shui.azurewebsites.net/bdwk/)</i>
 * [爱文件](http://aiwenjian.com/)
+
+#### 中文说明特别版附注
+greenvpn已死，Betternet已亡，vpngate封杀，lantern残存，所以这里推荐freevpn和国产的aoyouvpn。当然这些都是免费的，付费好用的vpn一抓一大把，但贵，如果愿意用就去用付费的，没必要看此类文章了。
