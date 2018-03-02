@@ -60,4 +60,4 @@
 * [爱文件](http://aiwenjian.com/)
 
 #### 中文说明特别版附注
-greenvpn已死，Betternet已亡，vpngate封杀，lantern残存，所以这里推荐freevpn和国产的aoyouvpn。当然这些都是免费的，付费好用的vpn一抓一大把，但贵，如果愿意用就去用付费的，没必要看此类文章了。
+greenvpn已死，Betternet已亡，vpngate封杀，lantern残存，所以这里推荐freevpn和aoyouvpn。当然这些都是免费的，付费好用的vpn一抓一大把，但贵，如果愿意用就去用付费的，没必要看此类文章了。
