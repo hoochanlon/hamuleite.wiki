@@ -47,7 +47,7 @@
 * <i>[beemp3s](http://beemp3s.org/)</i>
 * <i>[SoundCouldMp3](https://soundcloudmp3.org/zh)</i>
 * <i>[51ape](http://www.51ape.com/)</i>
-[//]:<>(茉莉音乐播放器)
+<!--茉莉音乐播放器-->
 
 #### 免费书籍下载站点
 * <i>[epubee](http://cn.epubee.com/books/)</i>
