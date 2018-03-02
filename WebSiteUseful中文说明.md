@@ -60,4 +60,7 @@
 * [爱文件](http://aiwenjian.com/)
 
 #### 中文说明特别版附注
-如今greenvpn已死，Betternet已亡，vpngate封杀，lantern残存，所以这里推荐freevpn和aoyouvpn。另外chrome扩展的SurfEasy VPN（500M流量限制）、SetupVpn（免费不稳定）、西便门（附带黄网链接），都是还可以的选择。当然这些都是免费的，付费好用的vpn一抓一大把，但贵，如果愿意用就去用付费的，没必要看此类文章了。
+如今greenvpn已死，Betternet已亡，vpngate封杀，lantern残存。
+所以这里推荐freevpn和aoyouvpn。
+chrome扩展推荐SurfEasy VPN（500M流量限制）、SetupVpn（免费不稳定）、西便门（附带黄网链接），都是还可以的选择。
+当然这些都是免费的，付费好用的vpn一抓一大把，但贵，如果愿意用就去用付费的，没必要看此类文章了。
