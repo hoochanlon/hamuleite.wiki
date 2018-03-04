@@ -24,6 +24,8 @@
 #### ss/ssr分享站点
 * [科学上网](http://i.wuw.red) （屏蔽了轮子的不健康宣传）
 * [我爱酸酸乳](https://52ssr.cn)
+* [ubedu](https://www.ubedu.site/ss-ssr.html)
+* [freessr](https://freessr.win)
 * [逗比](https://doub.io) (网站有镜像站点)
 * [ssrshare](https://www.ssrshare.com) (需注册查看)
 
