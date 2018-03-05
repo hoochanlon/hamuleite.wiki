@@ -5,7 +5,7 @@
 
 #### 排版约定
  * <samp>格式化字体表示维护状况不稳定</samp>
- * <samp>删除线代表已不能使用</samp>
+ * <s>删除线</s>代表已不能使用
 #### 谷歌镜像站点  
  * [谷歌学术镜像<i>_google</i>学术搜索导航](http://ac.scmor.com/)
  * [<i>google</i>镜像站](https://google.jiongjun.cc/)
