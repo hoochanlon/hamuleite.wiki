@@ -1,4 +1,3 @@
-#### ss/ssr分享站点
 * https://www.ssrshare.com
 * https://www.ubedu.site/ss-ssr.html
 * https://freessr.win
