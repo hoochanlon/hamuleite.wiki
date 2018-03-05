@@ -1,15 +1,3 @@
-#### 临时邮箱站点
-* http://24mail.chacuo.net
-* https://10minutemail.org
-* http://www.bccto.me
-
-#### 虚拟电话
-* https://www.freeonlinephone.org
-* https://www.receivesmsonline.net
-* http://receive-sms-now.com
-* http://receivefreesms.com
-* http://www.receive-sms.com
-
 #### 书籍下载
 * http://www.gutenberg.org
 * https://sobooks.cc
