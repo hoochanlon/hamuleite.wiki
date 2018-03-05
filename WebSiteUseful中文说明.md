@@ -60,7 +60,7 @@
 * <i>[sobooks](https://sobooks.cc/)</i>
 #### 百度文库免券下载站点
 * <i>[YHI](https://shui.azurewebsites.net/bdwk/)</i>
-* <s>爱文件http://aiwenjian.com</s>
+* <s>爱文件aiwenjian.com</s>
 
 #### 将图片转换为ASCII文本的站点
 * <i>[picascii](http://picascii.com/)</i>
