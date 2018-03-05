@@ -1,11 +1,3 @@
-<img src="https://img.shields.io/badge/build-to be continued-red.svg" title="如果有好的镜像站点可以推荐来">
-<a  href="mailto:loremwalker@hotmail.com">
-<img src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1%E8%81%94%E7%B3%BB%E4%BD%9C%E8%80%85-outlook-blue.svg">
-</a>
-
-#### 排版约定
- * <samp>格式化字体表示维护状况不稳定</samp>
- * <s>删除线</s>代表已不能使用
 #### 谷歌镜像站点  
  * [谷歌学术镜像<i>_google</i>学术搜索导航](http://ac.scmor.com/)
  * [<i>google</i>镜像站](https://google.jiongjun.cc/)
