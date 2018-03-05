@@ -4,7 +4,7 @@
 </a>
 
 #### 排版约定
- * <samp>格式化字体表示维护状况不稳定,删除线代笔已不能使用</samp>
+ * <samp>格式化字体表示维护状况不稳定,删除线代表已不能使用</samp>
 #### 谷歌镜像站点  
  * [谷歌学术镜像<i>_google</i>学术搜索导航](http://ac.scmor.com/)
  * [<i>google</i>镜像站](https://google.jiongjun.cc/)
@@ -60,7 +60,7 @@
 * <i>[sobooks](https://sobooks.cc/)</i>
 #### 百度文库免券下载站点
 * <i>[YHI](https://shui.azurewebsites.net/bdwk/)</i>
-* <s>[爱文件](http://aiwenjian.com/)</s>
+* <s>爱文件http://aiwenjian.com</s>
 
 #### 将图片转换为ASCII文本的站点
 * <i>[picascii](http://picascii.com/)</i>
