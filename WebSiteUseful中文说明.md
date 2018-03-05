@@ -60,7 +60,12 @@
 * <i>[sobooks](https://sobooks.cc/)</i>
 #### 百度文库免券下载站点
 * <i>[YHI](https://shui.azurewebsites.net/bdwk/)</i>
-* [爱文件](http://aiwenjian.com/)
+* <s>[爱文件](http://aiwenjian.com/)</s>
+
+#### 将图片转换为ASCII文本的站点
+* <i>[picascii](http://picascii.com/)</i>
+* <i>[makepic](http://www.makepic.net/Tool/Image2ascii.html)</i>
+
 
 #### 中文说明特别版附注
 如今greenvpn已死，Betternet已亡，vpngate封杀，lantern残存；推荐freevpn和aoyouvpn。   
