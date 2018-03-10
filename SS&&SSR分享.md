@@ -1,5 +1,6 @@
 * https://www.ssrshare.com
 * https://free-ss.site
+* https://freess.pw
 * https://freessr.win
 * https://52ssr.cn
 * https://doub.io （科学访问，有镜像站点）
