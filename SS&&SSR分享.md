@@ -1,6 +1,6 @@
 * https://freess.pw
-* https://freess.cx
 * https://freessr.win
+* https://freess.cx
 * https://52ssr.cn
 * http://webosss.com/tool/socket
 * https://www.ssrshare.com
