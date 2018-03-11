@@ -1,5 +1,5 @@
 * https://www.ssrshare.com
-* <s>https://free-ss.fq </s>(不能访问)
+* <s>https://free-ss.fq </s> (不能访问)
 * https://freess.pw
 * https://freess.cx
 * https://freessr.win
