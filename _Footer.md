@@ -1,1 +1,1 @@
-<p style="text-align:center">https://loremwalker.github.io</p>
+https://loremwalker.github.io
