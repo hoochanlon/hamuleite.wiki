@@ -2,7 +2,6 @@
 * https://free-ss.site
 * https://freess.pw
 * https://freess.cx
-* https://free.ssmgr.top
 * https://freessr.win
 * https://52ssr.cn
 * https://doub.io （科学访问，有镜像站点）
