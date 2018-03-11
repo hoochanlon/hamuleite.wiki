@@ -10,5 +10,5 @@
 * http://www.easyicon.net
 
 #### 图片转为ASCII
-* [picascii](http://picascii.com/)
-* [makepic](http://www.makepic.net/Tool/Image2ascii.html)
+* http://picascii.com
+* http://www.makepic.net/Tool/Image2ascii.html
