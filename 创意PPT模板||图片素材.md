@@ -6,6 +6,7 @@
 #### 图片素材
 * [pixbay](https://pixabay.com/)
 * [站长图片](http://sc.chinaz.com/tupian/)
+* [easyicon](http://www.easyicon.net/)
 
 #### 图片转为ASCII
 * [picascii](http://picascii.com/)
