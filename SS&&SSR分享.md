@@ -5,6 +5,7 @@
 * https://freess.cx
 * https://52ssr.cn
 * https://www.ssrshare.com
+* https://www.nutgeek.com/ssshadowsocks
 * http://webosss.com/tool/socket
 * http://www.honsuv.com/?post=90
 
