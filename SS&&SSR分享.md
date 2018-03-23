@@ -7,7 +7,7 @@
 * https://en.ishadowx.net
 * http://webosss.com/tool/socket
 ---
-#### 同类型站点
+#### 多域名
 * http://shadowsockssr.tk
 * http://sharefanqiang.herokuapp.com
 ---
