@@ -6,6 +6,8 @@
 * https://en.ss8.fun
 * https://en.ishadowx.net
 * http://webosss.com/tool/socket
+---
+#### 同类型站点
 * http://shadowsockssr.tk
 * http://sharefanqiang.herokuapp.com
 ---
