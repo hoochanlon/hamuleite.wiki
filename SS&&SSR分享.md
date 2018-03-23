@@ -5,7 +5,6 @@
 * https://52ssr.cn
 * https://en.ss8.fun
 * https://en.ishadowx.net
-* https://www.ssrshare.com
 * http://webosss.com/tool/socket
 * https://www.nutgeek.com/ssshadowsocks
 * http://sharefanqiang.herokuapp.com
@@ -20,6 +19,7 @@
 * https://global.ishadowx.net
 * http://i.wuw.red 
 * https://doub.io 
+* https://www.ssrshare.com
 ---
 #### 参考
 * <s>https://free-ss.fq </s>
