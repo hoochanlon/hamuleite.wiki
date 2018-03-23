@@ -6,11 +6,11 @@
 * https://en.ss8.fun
 * https://en.ishadowx.net
 * http://webosss.com/tool/socket
-* https://www.nutgeek.com/ssshadowsocks
 * http://shadowsockssr.tk
 * http://sharefanqiang.herokuapp.com
 ---
 #### 待定项
+* https://www.nutgeek.com/ssshadowsocks
 * http://www.honsuv.com/?post=90
 * https://freemz.tk/t/5
 * https://biulink.xyz
