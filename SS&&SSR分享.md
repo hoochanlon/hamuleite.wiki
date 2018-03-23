@@ -2,7 +2,8 @@
 
 * https://freess.pw
 * https://freessr.win
-* https://free.yitianjianss.com/
+* https://free.yitianjianss.com
+* http://www.vpn168.tk
 * https://52ssr.cn
 * https://en.ss8.fun
 * https://en.ishadowx.net
