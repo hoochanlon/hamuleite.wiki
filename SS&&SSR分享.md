@@ -31,7 +31,9 @@
 ---
 #### 参考
 * <s>https://free-ss.fq </s>
-
+---
+#### 说明
+待定项：为贴子、博客类型的账号分享文章，存在长期未更新，可用性没有相对的保障
 <!-- 
 https://free-ss.site
 https://free-ss.gq
