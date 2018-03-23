@@ -2,6 +2,7 @@
 
 * https://freess.pw
 * https://freessr.win
+* https://free.yitianjianss.com/
 * https://52ssr.cn
 * https://en.ss8.fun
 * https://en.ishadowx.net
