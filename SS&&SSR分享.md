@@ -3,6 +3,7 @@
 * https://freess.pw
 * https://freessr.win
 * https://52ssr.cn
+* https://en.ss8.fun
 * https://www.ssrshare.com
 * http://webosss.com/tool/socket
 * https://www.nutgeek.com/ssshadowsocks
