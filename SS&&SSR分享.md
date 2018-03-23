@@ -7,6 +7,7 @@
 * https://en.ishadowx.net
 * http://webosss.com/tool/socket
 * https://www.nutgeek.com/ssshadowsocks
+* http://shadowsockssr.tk
 * http://sharefanqiang.herokuapp.com
 ---
 #### 待定项
