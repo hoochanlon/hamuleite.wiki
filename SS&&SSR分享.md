@@ -17,6 +17,7 @@
 * https://biulink.xyz
 ---
 #### 科学访问
+* https://tool.ssrshare.com/tool/free_ssr
 * https://freess.cx
 * https://free.4kvpn.com
 * https://global.ishadowx.net
