@@ -6,8 +6,7 @@
 * https://en.ss8.fun
 * https://en.ishadowx.net
 * http://webosss.com/tool/socket
-* http://shadowsockssr.tk
-* http://sharefanqiang.herokuapp.com （同上）
+* http://sharefanqiang.herokuapp.com
 ---
 #### 待定项
 * https://www.nutgeek.com/ssshadowsocks
@@ -29,4 +28,5 @@
 <!-- 
 https://free-ss.site
 https://free-ss.gq
+http://shadowsockssr.tk
 -->
