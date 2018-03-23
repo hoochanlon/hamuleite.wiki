@@ -17,6 +17,7 @@
 * https://freemz.tk/t/5
 * https://biulink.xyz
 * https://shadowsocksph.space/
+* https://github.com/NoBey/Shadowsocks-free
 ---
 #### 科学访问
 * https://www.ssrshare.com
@@ -33,7 +34,7 @@
 * <s>https://free-ss.fq </s>
 ---
 #### 说明
-待定项：为贴子、博客类型的账号分享文章，存在长期未更新，可用性没有相对的保障
+待定项：为贴子、博客类型的账号分享文章，存在长期未更新，可用性没有相对的保障；不太推荐
 <!-- 
 https://free-ss.site
 https://free-ss.gq
