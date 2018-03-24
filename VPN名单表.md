@@ -12,12 +12,12 @@ vpn|使用限制|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 
-#### 濒临灭绝或消亡的VPN名单
+#### 封杀殆尽或已消亡的VPN名单
 |vpn|
 |:-:|
 |gatevpn|
-|batternet|
 |greenvpn|
 |lantern|
+|batternet|
 
 一切以自身体验为准，以上仅供参考
