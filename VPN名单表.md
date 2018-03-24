@@ -2,6 +2,7 @@ vpn|使用限制|
 |:-:|:-:|
 |[VyprVPN](https://www.goldenfrog.com/zh/vyprvpn)|付费|
 |[ExpressVPN](https://www.expressvpn.com)|付费|
+|[astrill](https://www.astrill.com/home)|付费|
 |[SurfEasy VPN](https://www.surfeasy.com)| 500M流量|
 |[windscribe](https://chn.windscribe.com)|10G流量限制|
 |[setup VPN](https://setupvpn.com/)|免费服务器较不稳定|
