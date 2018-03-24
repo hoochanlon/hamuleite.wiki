@@ -1,6 +1,6 @@
 vpn|使用限制|
 |:-:|:-:|
-|[astrill](https://www.astrill.com/home)|付费|
+|[AstrillVPN](https://www.astrill.com/home)|付费|
 |[VyprVPN](https://www.goldenfrog.com/zh/vyprvpn)|付费|
 |[ExpressVPN](https://www.expressvpn.com)|付费|
 |[SurfEasyVPN](https://www.surfeasy.com)| 500M流量|
@@ -11,4 +11,5 @@ vpn|使用限制|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 
-曾使用过，但行将就木或已消亡的免费vpn：gatevpn、batternet、greenvpn、lantern
+曾使用过，但行将就木或已消亡的免费vpn：gatevpn、batternet、greenvpn、lantern  
+以上仅供参考
