@@ -1,11 +1,11 @@
 [[置顶!]vps搭建ss服务器连接互联网教程（需科学访问）](https://medium.com/@jackme256/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91-vultr-vps-%E6%90%AD%E5%BB%BA-shadowsocks-ss-%E6%95%99%E7%A8%8B-%E6%96%B0%E6%89%8B%E5%90%91-968613081aae)
 ---
 #### 可用
-* http://www.vpn168.tk
 * https://freess.pw
 * https://freessr.win
 * https://free.yitianjianss.com
-* https://get.freess.today/
+* https://get.freess.today
+* http://www.vpn168.tk
 * https://52ssr.cn
 * https://en.ss8.fun
 * https://en.ishadowx.net
