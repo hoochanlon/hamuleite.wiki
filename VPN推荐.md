@@ -8,4 +8,4 @@ vpn|试用限制|
 |[ininja Free Proxy VPN](https://ininja.org)|无|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 
-行将就木或已经消亡的免费vpn：gatevpn、batternet、greenvpn、lantern
+曾使用过，但行将就木或已消亡的免费vpn：gatevpn、batternet、greenvpn、lantern
