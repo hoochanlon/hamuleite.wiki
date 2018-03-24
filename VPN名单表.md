@@ -1,3 +1,4 @@
+#### 可使用的VPN名单
 vpn|使用限制|
 |:-:|:-:|
 |[AstrillVPN](https://www.astrill.com/home)|付费|
@@ -11,5 +12,12 @@ vpn|使用限制|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 
-曾使用过，但行将就木或已消亡的免费vpn：gatevpn、batternet、greenvpn、lantern  
-以上仅供参考
+#### 濒临灭绝或消亡的VPN名单
+|vpn|
+|:-:|
+|gatevpn|
+|batternet|
+|greenvpn|
+|lantern|
+
+一切以自身体验为准，以上仅供参考
