@@ -5,7 +5,6 @@
 * https://freess.pw
 * http://www.ssrfx.com
 * http://www.vpn168.tk
-* https://free.yitianjianss.com
 * https://get.freess.today
 * https://52ssr.cn
 * https://en.ss8.fun
@@ -26,10 +25,12 @@
 * https://www.ssrshare.com
 * https://tool.ssrshare.com/tool/free_ssr
 * https://doub.io 
-* https://freess.cx
-* https://free.4kvpn.com
 * https://global.ishadowx.net
 * http://i.wuw.red 
+* https://freess.cx
+* https://free.4kvpn.com
+* https://free.yitianjianss.com
+
 
 
 ---
