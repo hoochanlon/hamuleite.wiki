@@ -19,7 +19,6 @@
 * https://freemz.tk/t/5
 * https://biulink.xyz
 * https://shadowsocksph.space/
-* https://github.com/NoBey/Shadowsocks-free
 ---
 #### 科学访问
 * https://www.ssrshare.com
