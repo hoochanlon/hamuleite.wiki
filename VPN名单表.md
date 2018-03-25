@@ -4,6 +4,8 @@ vpn|使用限制|
 |[AstrillVPN](https://www.astrill.com/home)|付费|
 |[VyprVPN](https://www.goldenfrog.com/zh/vyprvpn)|付费|
 |[ExpressVPN](https://www.expressvpn.com)|付费|
+|[CactusVpn](https://www.cactusvpn.com)|付费|
+|[ibvpn](https://www.ibvpn.com)|付费|
 |[SurfEasyVPN](https://www.surfeasy.com)| 500M流量|
 |[windscribe](https://chn.windscribe.com)|10G流量限制|
 |[SetupVPN](https://setupvpn.com/)|免费服务器较不稳定|
