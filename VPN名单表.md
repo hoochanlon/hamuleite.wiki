@@ -8,9 +8,10 @@ vpn|使用限制|
 |[ibvpn](https://www.ibvpn.com)|付费|
 |[SurfEasyVPN](https://www.surfeasy.com)| 500M流量|
 |[windscribe](https://chn.windscribe.com)|10G流量限制|
+|zenmate|(https://zenmate.com/)|30天试用|
 |[SetupVPN](https://setupvpn.com/)|免费服务器较不稳定|
 |[devpn](https://devpn.info/)| 一小时更换一次密码<br>服务器以及协议上的限制|
-|[freeVPN](https://www.freevpn.pw/zh-cn)|定时弹窗|
+|[freeVPN](https://www.freevpn.pw/zh-cn)|无|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 
