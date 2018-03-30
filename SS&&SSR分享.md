@@ -8,7 +8,7 @@
 * https://get.freess.today
 * https://52ssr.cn
 * https://en.ss8.fun
-* https://en.ishadowx.net
+* https://get.ishadowx.net
 * http://webosss.com/tool/socket
 * http://sharefanqiang.herokuapp.com
 ---
