@@ -4,6 +4,7 @@
 * https://freessr.win
 * https://freess.pw
 * http://www.ssrfx.com
+* https://sharefanqiang.herokuapp.com
 * http://www.vpn168.tk
 * https://get.freess.today
 * https://52ssr.cn
