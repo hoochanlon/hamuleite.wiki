@@ -14,8 +14,8 @@
 #### 待定项
 * https://www.nutgeek.com/ssshadowsocks
 * http://www.honsuv.com/?post=90
-* http://www.ssrfx.com
 * https://pdf-lib.org/Home/Details/782
+* http://www.ssrfx.com
 * https://freemz.tk/t/5
 * https://biulink.xyz
 * https://shadowsocksph.space/
@@ -37,7 +37,7 @@
 * <s>https://free-ss.fq </s>
 ---
 #### 说明
-待定项：为贴子、博客类型的账号分享文章，存在长期未更新，可用性没有相对的保障；不太推荐
+待定项：为贴子、博客类型的账号分享文章，可能存在长期未更新，不太推荐；
 <!-- 
 https://free-ss.site
 https://free-ss.gq
