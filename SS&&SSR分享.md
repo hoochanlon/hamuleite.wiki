@@ -12,7 +12,7 @@
 * http://webosss.com/tool/socket
 ---
 #### 镜像站点
-* doub.ws
+* https://doub.ws
 * https://tool.ssrshare.xyz/tool/free_ssr
 ---
 #### 待定项
