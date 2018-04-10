@@ -11,6 +11,10 @@
 * https://get.ishadowx.net
 * http://webosss.com/tool/socket
 ---
+#### 镜像站点
+* doub.ws
+* https://tool.ssrshare.xyz/tool/free_ssr
+---
 #### 待定项
 * https://www.nutgeek.com/ssshadowsocks
 * http://www.honsuv.com/?post=90
