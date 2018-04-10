@@ -15,6 +15,7 @@ vpn|使用限制|
 |[freeVPN](https://www.freevpn.pw/zh-cn)|无|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
+|[opera browser](https://www.opera.com/zh-cn)|无|
 
 #### 封杀殆尽或已消亡的VPN名单
 |vpn|
