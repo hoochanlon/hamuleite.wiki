@@ -9,6 +9,7 @@ vpn|使用限制|
 |:-:|:-:|
 |[AstrillVPN](https://www.astrill.com/home)|付费|
 |[VyprVPN](https://www.goldenfrog.com/zh/vyprvpn)|付费|
+|[ComodoEasyVPN](https://www.comodo.com)|付费|
 |[zenmate](https://zenmate.com/)|付费|
 |[ExpressVPN](https://www.expressvpn.com)|付费|
 |[CactusVpn](https://www.cactusvpn.com)|付费|
