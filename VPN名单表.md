@@ -14,6 +14,7 @@ vpn|使用限制|
 |[CactusVpn](https://www.cactusvpn.com)|付费|
 |[PlexVpn](https://www.plexvip.com/)|付费|
 |[ibvpn](https://www.ibvpn.com)|付费|
+|[Viscosity](https://www.sparklabs.com/viscosity/)|试用30天|
 |[SurfEasyVPN](https://www.surfeasy.com)| 500M流量|
 |[windscribe](https://chn.windscribe.com)|10G流量限制|
 |[SetupVPN](https://setupvpn.com/)|免费服务器较不稳定|
@@ -22,6 +23,10 @@ vpn|使用限制|
 |[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 |[opera browser](https://www.opera.com/zh-cn)|无|
+
+#### 网站辅助
+* https://www.freeopenvpn.org/en/connect.php
+* https://www.vpnbook.com/freevpn
 
 #### 封杀殆尽或已消亡的VPN名单
 |vpn|
