@@ -5,7 +5,7 @@
 #### 可用
 * https://freessr.win
 * https://freess.pw
-* https://sharefanqiang.herokuapp.com
+* https://share-shadowsocksr.herokuapp.com
 * http://www.vpn168.tk
 * https://get.freess.today
 * https://52ssr.cn
