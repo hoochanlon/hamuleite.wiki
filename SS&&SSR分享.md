@@ -6,6 +6,7 @@
 * https://freessr.win
 * https://freess.pw
 * https://share-shadowsocksr.herokuapp.com
+* https://share-shadowsocks.herokuapp.com
 * http://www.vpn168.tk
 * https://get.freess.today
 * https://52ssr.cn
