@@ -3,10 +3,10 @@
 * [自建ss分享网站heroku部署项目&教程](https://github.com/the0demiurge/ShadowSocksShare-OpenShift) 
 * [自建ssr分享网站heroku部署项目&教程](https://github.com/zc-zh-001/ShadowSocks-Share)
 #### 可用
-* https://freessr.win
-* https://freess.pw
 * https://share-shadowsocksr.herokuapp.com
 * https://share-shadowsocks.herokuapp.com
+* https://freess.pw
+* https://freessr.win
 * http://www.vpn168.tk
 * https://get.freess.today
 * https://52ssr.cn
