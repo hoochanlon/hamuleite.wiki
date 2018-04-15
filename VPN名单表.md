@@ -23,7 +23,6 @@ vpn|使用限制|
 |[OpenVpn](https://www.techspot.com/downloads/5182-openvpn.html)|无|
 |[freeVPN](https://www.freevpn.pw/zh-cn)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
-|[opera browser](https://www.opera.com/zh-cn)|无|
 |[anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|无|
 
 #### 网站辅助
@@ -34,9 +33,9 @@ vpn|使用限制|
 |vpn|
 |:-:|
 |gatevpn|
-|[aoyouVPN]|
+|aoyouVPN]|
 |greenvpn|
 |lantern|
 |batternet|
-
+|opera browser|
 一切以自身体验为准，以上仅供参考
