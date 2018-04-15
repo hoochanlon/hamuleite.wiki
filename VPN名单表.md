@@ -22,7 +22,6 @@ vpn|使用限制|
 |[devpn](https://devpn.info/)| 一小时更换一次密码<br>服务器以及协议上的限制|
 |[OpenVpn](https://www.techspot.com/downloads/5182-openvpn.html)|无|
 |[freeVPN](https://www.freevpn.pw/zh-cn)|无|
-|[aoyouVPN](http://www.aoyouvpn.com)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 |[opera browser](https://www.opera.com/zh-cn)|无|
 |[anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|无|
@@ -35,6 +34,7 @@ vpn|使用限制|
 |vpn|
 |:-:|
 |gatevpn|
+|[aoyouVPN]|
 |greenvpn|
 |lantern|
 |batternet|
