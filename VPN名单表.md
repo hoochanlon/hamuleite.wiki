@@ -20,6 +20,7 @@ vpn|使用限制|
 |[windscribe](https://chn.windscribe.com)|10G流量限制|
 |[SetupVPN](https://setupvpn.com/)|免费服务器较不稳定|
 |[devpn](https://devpn.info/)| 一小时更换一次密码<br>服务器以及协议上的限制|
+|[freeVPN](https://www.freevpn.pw/zh-cn)|无|
 |[OpenVpn](https://www.techspot.com/downloads/5182-openvpn.html)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
 |[anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|无|
