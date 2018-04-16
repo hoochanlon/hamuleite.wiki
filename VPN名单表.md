@@ -12,6 +12,7 @@ vpn|使用限制|
 |[VyprVPN](https://www.goldenfrog.com/zh/vyprvpn)|付费|
 |[ComodoEasyVPN](https://www.comodo.com)|付费|
 |[zenmate](https://zenmate.com/)|付费|
+|[nordvpn](https://nordvpn.com/zh/)|付费|
 |[ExpressVPN](https://www.expressvpn.com)|付费|
 |[CactusVpn](https://www.cactusvpn.com)|付费|
 |[PlexVpn](https://www.plexvip.com/)|付费|
