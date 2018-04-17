@@ -29,11 +29,13 @@ vpn|使用限制|
 |[OpenVpn](https://www.techspot.com/downloads/5182-openvpn.html)|无|
 |[opera](https://www.opera.com/zh-cn)|无|
 |[ininja Free Proxy](https://ininja.org)|无|
+|[whoer](https://whoer.net/en/vpn)|无|
 |[anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|无|
 
 #### 网站辅助
 * https://www.freeopenvpn.org/en/connect.php
 * https://www.vpnbook.com/freevpn
+* https://whoer.net
 
 #### 封杀殆尽或已消亡的VPN名单
 |vpn|
