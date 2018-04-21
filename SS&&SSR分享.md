@@ -45,6 +45,7 @@
 
 #### ssr订阅源
 
+* https://github.com/loremwalker/WebSiteUseful/blob/master/rss/freessr.txt
 
 #### 说明
 待定项：为贴子、博客类型的账号分享文章，可能存在长期未更新，不太推荐；
