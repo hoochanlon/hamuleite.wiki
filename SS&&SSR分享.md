@@ -46,7 +46,7 @@
 #### ssr订阅源
 * https://raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
 * https://github.com/loremwalker/WebSiteUseful/blob/master/rss/freessr.txt
-
+* http://share-shadowsocksr.herokuapp.com/subscribe?valid=1
 #### 说明
 待定项：为贴子、博客类型的账号分享文章，可能存在长期未更新，不太推荐；
 
