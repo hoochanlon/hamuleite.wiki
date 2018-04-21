@@ -15,7 +15,7 @@
 * http://webosss.com/tool/socket
 
 #### 镜像站点
-* https://doub.ws
+* https://doub.loan
 * https://tool.ssrshare.xyz/tool/free_ssr
 
 #### 待定项
