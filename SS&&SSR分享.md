@@ -31,6 +31,7 @@
 * https://www.ssrshare.com
 * https://tool.ssrshare.com/tool/free_ssr
 * https://doub.io 
+* https://free-ss.site
 * https://global.ishadowx.net
 * http://i.wuw.red 
 * https://freess.cx
@@ -42,8 +43,4 @@
 
 #### 说明
 待定项：为贴子、博客类型的账号分享文章，可能存在长期未更新，不太推荐；
-<!-- 
-https://free-ss.site
-https://free-ss.gq
-http://shadowsockssr.tk
--->
+
