@@ -10,7 +10,6 @@
 * http://www.vpn168.tk
 * https://52ssr.cn
 * https://en.ss8.fun
-* https://get.ishadowx.net
 * http://webosss.com/tool/socket
 
 #### 镜像站点
@@ -28,6 +27,7 @@
 
 #### 科学访问
 * https://www.ssrshare.com
+* https://get.ishadowx.net
 * https://get.freess.today
 * https://tool.ssrshare.com/tool/free_ssr
 * https://doub.io 
