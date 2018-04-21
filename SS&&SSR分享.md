@@ -8,7 +8,6 @@
 * https://freess.pw
 * https://freessr.win
 * http://www.vpn168.tk
-* https://get.freess.today
 * https://52ssr.cn
 * https://en.ss8.fun
 * https://get.ishadowx.net
@@ -29,6 +28,7 @@
 
 #### 科学访问
 * https://www.ssrshare.com
+* https://get.freess.today
 * https://tool.ssrshare.com/tool/free_ssr
 * https://doub.io 
 * https://free-ss.site
