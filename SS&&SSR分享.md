@@ -47,6 +47,7 @@
 * https://raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
 * http://share-shadowsocksr.herokuapp.com/subscribe?valid=1
 * http://share-shadowsocks.herokuapp.com/full/subscribe
+* https://prom-php.herokuapp.com/cloudfra_ssr.txt
 
 #### 说明
 待定项：为贴子、博客类型的账号分享文章，可能存在长期未更新，不太推荐；
