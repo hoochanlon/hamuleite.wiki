@@ -44,7 +44,7 @@
 * ss@rohankdd.com (free-ss.site)
 
 #### ssr订阅源
-
+* https://raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
 * https://github.com/loremwalker/WebSiteUseful/blob/master/rss/freessr.txt
 
 #### 说明
