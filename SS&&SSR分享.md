@@ -36,7 +36,6 @@
 * https://global.ishadowx.net
 * http://i.wuw.red 
 * https://freess.cx
-* https://free.4kvpn.com
 * https://free.yitianjianss.com
 
 #### 获取地址邮箱
@@ -53,3 +52,7 @@
 #### 说明
 待定项：为贴子、博客类型的账号分享文章，可能存在长期未更新，不太推荐；
 
+<!--
+已失效
+https://free.4kvpn.com
+-->
