@@ -14,6 +14,7 @@
 
 #### 镜像站点
 * https://doub.loan
+* http://free-ss.tk
 * https://tool.ssrshare.xyz/tool/free_ssr
 
 #### 待定项
