@@ -40,16 +40,16 @@
 * https://freess.cx
 * https://free.yitianjianss.com
 
-#### 获取地址邮箱
-* toyoooooooooooo@gmail.com (doub.io)
-* ss@rohankdd.com (free-ss.site)
-
 #### ssr订阅源
 * https://www.nutgeek.cn/newsubscribe/
 * https://prom-php.herokuapp.com/cloudfra_ssr.txt
 * http://share-shadowsocks.herokuapp.com/full/subscribe
 * http://share-shadowsocksr.herokuapp.com/subscribe?valid=1
 * https://raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
+
+#### 分享邮箱
+* toyoooooooooooo@gmail.com (doub.io)
+* ss@rohankdd.com (free-ss.site)
 
 <!--
 已失效
