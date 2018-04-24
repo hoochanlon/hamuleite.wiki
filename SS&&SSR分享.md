@@ -5,7 +5,6 @@
 #### 可用
 * https://share-shadowsocksr.herokuapp.com
 * https://share-shadowsocks.herokuapp.com
-* https://freess.pw
 * https://freessr.win
 * http://www.vpn168.tk
 * https://52ssr.cn
@@ -55,4 +54,5 @@
 <!--
 已失效
 https://free.4kvpn.com
+https://freess.pw
 -->
