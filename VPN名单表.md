@@ -36,7 +36,7 @@ vpn|使用限制|
 |vpn|
 |:-:|
 |greenvpn|
-|lantern（改地址）|
+|lantern|
 |freeVPN|
 |batternet|
 
