@@ -6,8 +6,8 @@
 * [自建ss分享网站heroku部署项目&教程](https://github.com/the0demiurge/ShadowSocksShare-OpenShift) 
 * [自建ssr分享网站heroku部署项目&教程](https://github.com/zc-zh-001/ShadowSocks-Share)
 #### 可用站点
-* https://share-shadowsocksr.herokuapp.com
-* https://share-shadowsocks.herokuapp.com
+* https://share-shadowsocksr.herokuapp.com （每月近月底流量配额已用完）
+* https://share-shadowsocks.herokuapp.com （同上）
 * https://freessr.win
 * http://www.vpn168.tk
 * https://52ssr.cn
