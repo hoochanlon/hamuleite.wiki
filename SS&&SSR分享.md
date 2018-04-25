@@ -1,5 +1,6 @@
 ## 使用须知
-待定项为贴子、博客类型的账号分享文章，有些博主可能存在长期未更新，有待观察；
+待定项为贴子、博客类型的账号分享文章，有些博主可能存在长期未更新，有待观察；由于heroku部署的站点访问量超出限制，为此多部署另外相同的分享站点，用以分流达到延缓内存溢出或是流量耗尽。
+
 ### 对heroku二级域分享站点的说明
 heroku的免费配额与限制：
 * Network Bandwidth/流量: 2TB/month – Soft
@@ -8,7 +9,7 @@ heroku的免费配额与限制：
 * Slug Size/存储空间: 300MB – Hard
 * Request Length/请求时间: 30 seconds – Hard
 
-提示Application error，是由于访问量占用超出运行内存或因流量耗尽而停止服务
+提示Application error，是由于访问量占用内存溢出或因流量耗尽而停止服务
 
 ## 教程向导
 * [vps搭建ss服务器连接互联网教程（需爱国访问）](https://medium.com/@jackme256/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91-vultr-vps-%E6%90%AD%E5%BB%BA-shadowsocks-ss-%E6%95%99%E7%A8%8B-%E6%96%B0%E6%89%8B%E5%90%91-968613081aae)
