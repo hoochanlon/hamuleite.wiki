@@ -8,7 +8,7 @@ heroku的免费配额与限制：
 * Slug Size/存储空间: 300MB – Hard
 * Request Length/请求时间: 30 seconds – Hard
 
-由于访问量过大，超出可运行内存或是流量耗尽而停止了服务，所以提示Application error，流量直至下个月刷新生效
+由于访问量占用超出运行内存或是流量耗尽而停止了服务，所以提示Application error，流量直至下个月刷新生效
 
 ## 教程向导
 * [vps搭建ss服务器连接互联网教程（需爱国访问）](https://medium.com/@jackme256/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91-vultr-vps-%E6%90%AD%E5%BB%BA-shadowsocks-ss-%E6%95%99%E7%A8%8B-%E6%96%B0%E6%89%8B%E5%90%91-968613081aae)
