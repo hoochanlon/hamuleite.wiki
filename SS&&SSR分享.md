@@ -8,6 +8,7 @@
 #### 可用站点
 * https://share-shadowsocksr.herokuapp.com （每月近月底流量配额已用完）
 * https://share-shadowsocks.herokuapp.com （同上）
+* https://newdoub.com
 * https://freessr.win
 * http://www.vpn168.tk
 * https://52ssr.cn
