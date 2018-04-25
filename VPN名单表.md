@@ -29,7 +29,7 @@ vpn|使用限制|
 |[betternet](https://www.betternet.co/)|提供免费服务器|
 |[Cisco Anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|需要提供服务器账户|
 
-## vpn、proxy配置站点
+## vpn&proxy配置站点
 * https://whoer.net
 * https://www.vpnbook.com/freevpn
 * https://www.freeopenvpn.org/en/connect.php
