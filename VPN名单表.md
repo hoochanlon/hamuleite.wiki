@@ -30,9 +30,9 @@ vpn|使用限制|
 |[Cisco Anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|需要提供服务器账户|
 
 #### vpn、proxy配置站点
-* https://www.freeopenvpn.org/en/connect.php
-* https://www.vpnbook.com/freevpn
 * https://whoer.net
+* https://www.vpnbook.com/freevpn
+* https://www.freeopenvpn.org/en/connect.php
 
 #### 封杀殆尽或已消亡的VPN名单
 |vpn|
