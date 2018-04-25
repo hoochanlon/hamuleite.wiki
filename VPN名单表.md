@@ -26,6 +26,7 @@ vpn|使用限制|
 |[ininja Free Proxy](https://ininja.org)|无|
 |[whoer](https://whoer.net/en/vpn)|无|
 |[psiphon](https://psiphon.ca/)|无|
+|[betternet](https://www.betternet.co/)|无|
 |[anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|无|
 
 #### 网站辅助
@@ -38,6 +39,5 @@ vpn|使用限制|
 |:-:|
 |greenvpn|
 |freeVPN|
-|batternet|
 
 一切以自身体验为准，以上仅供参考
