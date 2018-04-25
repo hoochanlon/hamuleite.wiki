@@ -37,7 +37,6 @@ vpn|使用限制|
 |vpn|
 |:-:|
 |greenvpn|
-|lantern|
 |freeVPN|
 |batternet|
 
