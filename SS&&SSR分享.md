@@ -1,13 +1,27 @@
-#### 使用须知
+## 使用须知
 待定项为贴子、博客类型的账号分享文章，有些博主可能存在长期未更新，有待观察；
+### 对heroku二级域分享站点的说明
+heroku的免费配额与限制：
+* Network Bandwidth/流量: 2TB/month – Soft
+* Shared DB processing/并发数: Max 200msec per second CPU time – Soft
+* Dyno RAM usage/内存: 512MB – Hard
+* Slug Size/存储空间: 300MB – Hard
+* Request Length/请求时间: 30 seconds – Hard
 
-#### 教程向导
+由于访问量过大，2T流量已用完停止了服务，所以提示Application error，直至下个月刷新生效
+
+## 教程向导
 * [vps搭建ss服务器连接互联网教程（需爱国访问）](https://medium.com/@jackme256/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91-vultr-vps-%E6%90%AD%E5%BB%BA-shadowsocks-ss-%E6%95%99%E7%A8%8B-%E6%96%B0%E6%89%8B%E5%90%91-968613081aae)
 * [自建ss分享网站heroku部署项目&教程](https://github.com/the0demiurge/ShadowSocksShare-OpenShift) 
 * [自建ssr分享网站heroku部署项目&教程](https://github.com/zc-zh-001/ShadowSocks-Share)
-#### 可用站点
-* https://share-shadowsocksr.herokuapp.com （每月近月底流量配额已用完）
-* https://share-shadowsocks.herokuapp.com （同上）
+
+
+
+## 可用站点
+* https://share-freessr.herokuapp.com
+* https://share-freess.herokuapp.com
+* https://share-shadowsocksr.herokuapp.com
+* https://share-shadowsocks.herokuapp.com 
 * https://newdoub.com
 * https://freessr.win
 * http://www.vpn168.tk
@@ -15,12 +29,12 @@
 * https://en.ss8.fun
 * http://webosss.com/tool/socket
 
-#### 镜像站点
+## 镜像站点
 * https://doub.loan
 * http://free-ss.tk
 * https://tool.ssrshare.xyz/tool/free_ssr
 
-#### 待定项
+## 待定项
 * https://www.nutgeek.com/ssshadowsocks
 * http://www.honsuv.com/?post=90
 * https://pdf-lib.org/Home/Details/782
@@ -29,7 +43,7 @@
 * https://biulink.xyz
 * https://shadowsocksph.space/
 
-#### 科学访问
+## 科学访问
 * https://www.ssrshare.com
 * https://get.ishadowx.net
 * https://get.freess.today
@@ -41,14 +55,14 @@
 * https://freess.cx
 * https://free.yitianjianss.com
 
-#### ssr订阅源
+## ssr订阅源
 * https://www.nutgeek.cn/newsubscribe/
 * https://prom-php.herokuapp.com/cloudfra_ssr.txt
 * http://share-shadowsocks.herokuapp.com/full/subscribe
 * http://share-shadowsocksr.herokuapp.com/subscribe?valid=1
 * https://raw.githubusercontent.com/ImLaoD/sub/master/ssrshare.com
 
-#### 分享邮箱
+## 分享邮箱
 * toyoooooooooooo@gmail.com (doub.io)
 * ss@rohankdd.com (free-ss.site)
 
