@@ -27,6 +27,7 @@
 ## 镜像站点
 * https://doub.loan
 * http://free-ss.tk
+* https://trial.ssbit.win
 * https://tool.ssrshare.xyz/tool/free_ssr
 
 ## 待定项
@@ -58,6 +59,7 @@
 ## 分享邮箱
 * toyoooooooooooo@gmail.com (doub.io)
 * ss@rohankdd.com (free-ss.site)
+* ye515430@gmail.com
 
 <!--
 已失效
