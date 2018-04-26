@@ -14,28 +14,31 @@
 提示Application error，是由于访问量占用内存溢出或因各项服务流量耗尽而停止服务
 
 ## 可用站点
-* https://share-shadowsocksr.herokuapp.com
-* https://share-shadowsocks.herokuapp.com 
-* https://newdoub.com
+
 * https://freessr.win
-* http://www.vpn168.tk
-* https://52ssr.cn
 * https://en.ss8.fun
+* https://52ssr.cn
+* https://newdoub.com
 * https://ss.ishadowx.com
 * http://webosss.com/tool/socket
-
-## 镜像站点
-* https://doub.loan
-* http://free-ss.tk
-* https://trial.ssbit.win
-* https://tool.ssrshare.xyz/tool/free_ssr
+* https://www.nutgeek.com/ssshadowsocks
+* https://share-shadowsocksr.herokuapp.com
+* https://share-shadowsocks.herokuapp.com 
 
 ## 待定项
-* https://www.nutgeek.com/ssshadowsocks
+
 * https://www.flyzy2005.com/fan-qiang/shadowsocks/free-ss-account/
-* https://pdf-lib.org/Home/Details/2638
-* http://www.ssrfx.com
 * https://biulink.xyz
+* http://www.ssrfx.com
+* http://www.vpn168.tk
+* https://pdf-lib.org/Home/Details/2638
+
+
+## 镜像站点
+
+* https://trial.ssbit.win
+* https://doub.loan
+* http://free-ss.tk
 
 ## 科学访问
 * https://www.ssrshare.com
