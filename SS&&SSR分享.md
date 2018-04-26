@@ -30,7 +30,7 @@
 ## 待定项
 * https://www.nutgeek.com/ssshadowsocks
 * http://www.honsuv.com/?post=90
-* https://pdf-lib.org/Home/Details/782
+* https://pdf-lib.org/Home/Details/2638
 * http://www.ssrfx.com
 * https://freemz.tk/t/5
 * https://biulink.xyz
