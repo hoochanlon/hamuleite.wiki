@@ -21,6 +21,7 @@
 * http://www.vpn168.tk
 * https://52ssr.cn
 * https://en.ss8.fun
+* ss.ishadowx.com
 * http://webosss.com/tool/socket
 
 ## 镜像站点
@@ -65,4 +66,8 @@ https://free.4kvpn.com
 https://freess.pw
 https://freemz.tk/t/5
 http://www.honsuv.com/?post=90
+-->
+<!--
+藏
+ https://fast.ishadowx.net
 -->
