@@ -33,9 +33,8 @@
 * http://www.honsuv.com/?post=90
 * https://pdf-lib.org/Home/Details/2638
 * http://www.ssrfx.com
-* https://freemz.tk/t/5
 * https://biulink.xyz
-* https://shadowsocksph.space/
+
 
 ## 科学访问
 * https://www.ssrshare.com
@@ -62,6 +61,8 @@
 
 <!--
 已失效
+https://shadowsocksph.space
 https://free.4kvpn.com
 https://freess.pw
+https://freemz.tk/t/5
 -->
