@@ -21,7 +21,7 @@
 * http://www.vpn168.tk
 * https://52ssr.cn
 * https://en.ss8.fun
-* ss.ishadowx.com
+* https://ss.ishadowx.com
 * http://webosss.com/tool/socket
 
 ## 镜像站点
