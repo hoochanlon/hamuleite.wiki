@@ -61,8 +61,8 @@
 
 ## 分享邮箱
 * toyoooooooooooo@gmail.com (doub.io)
-* ss@rohankdd.com (free-ss.site)
 * ye515430@gmail.com (yitianjianss)
+* ss@rohankdd.com (free-ss.site)
 
 <!--
 已失效
