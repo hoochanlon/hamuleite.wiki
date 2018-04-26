@@ -31,6 +31,7 @@
 
 ## 待定项
 * https://www.nutgeek.com/ssshadowsocks
+* * https://www.flyzy2005.com/fan-qiang/shadowsocks/free-ss-account/
 * https://pdf-lib.org/Home/Details/2638
 * http://www.ssrfx.com
 * https://biulink.xyz
