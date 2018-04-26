@@ -3,9 +3,6 @@
 ### 待定项
 为贴子、博客类型的账号分享文章，有些博主可能存在长期未更新，有待观察；
 
-### 部署heroku站点的原由
-由于heroku部署的站点访问量超出限制，为此多部署另外相同的分享站点，用以分流达到延缓内存溢出或是流量耗尽；对两个新站点做SEO优化，是不太明智的决定，可能随着访问量的上升还是会吃掉或耗尽，做完优化之后却不太想删除收录了。
-
 ### heroku的免费配额与限制
 * Network Bandwidth/流量: 2TB/month – Soft
 * Shared DB processing/并发数: Max 200msec per second CPU time – Soft
@@ -13,11 +10,9 @@
 * Slug Size/存储空间: 300MB – Hard
 * Request Length/请求时间: 30 seconds – Hard
 
-提示Application error，是由于访问量占用内存溢出或因流量耗尽而停止服务
+提示Application error，是由于访问量占用内存溢出或因各项服务流量耗尽而停止服务
 
 ## 可用站点
-* https://share-freessr.herokuapp.com
-* https://share-freess.herokuapp.com
 * https://share-shadowsocksr.herokuapp.com
 * https://share-shadowsocks.herokuapp.com 
 * https://newdoub.com
