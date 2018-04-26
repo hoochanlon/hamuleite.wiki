@@ -13,6 +13,10 @@
 
 提示Application error，是由于访问量占用内存溢出或因各项服务流量耗尽而停止服务
 
+### v2ray
+
+如果不嫌麻烦更安全的话，使用v2ray生成器将shadowsocks配置可以转换成v2ray的配置文件
+
 ## 可用站点
 
 * https://freessr.win
