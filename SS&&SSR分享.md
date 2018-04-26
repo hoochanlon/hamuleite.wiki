@@ -59,7 +59,7 @@
 ## 分享邮箱
 * toyoooooooooooo@gmail.com (doub.io)
 * ss@rohankdd.com (free-ss.site)
-* ye515430@gmail.com
+* ye515430@gmail.com (yitianjianss)
 
 <!--
 已失效
