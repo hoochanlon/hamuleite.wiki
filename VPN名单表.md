@@ -23,7 +23,7 @@ vpn|使用限制|
 |[aoyouvpn](http://www.aoyouvpn.com/)|完全免费|
 |[OpenVpn](https://www.techspot.com/downloads/5182-openvpn.html)|需要提供服务器与配置文件|
 |[opera](https://www.opera.com/zh-cn)|完全免费|
-|[ininja Free Proxy](https://ininja.org)|提供免费服务器|
+|[ininja Free Proxy](https://ininja.org)|完全免费|
 |[whoer](https://whoer.net/en/vpn)|提供免费服务器|
 |[psiphon](https://psiphon.ca/)|完全免费|
 |[betternet](https://www.betternet.co/)|提供免费服务器|
