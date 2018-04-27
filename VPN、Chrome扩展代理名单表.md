@@ -1,4 +1,4 @@
-## 可使用的VPN、PROXY名单
+## 可使用
 vpn|使用限制|
 |:-:|:-:|
 |[AstrillVPN](https://www.astrill.com/home)|付费|
