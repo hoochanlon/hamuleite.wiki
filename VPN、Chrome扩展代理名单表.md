@@ -14,7 +14,7 @@ vpn|使用限制|
 |[CactusVpn](https://www.cactusvpn.com)|付费|
 |[PlexVpn](https://www.plexvip.com/)|付费|
 |[ibvpn](https://www.ibvpn.com)|付费|
-|[(p) Google访问助手](http://www.ggfwzs.com/)|需要设置主页且只能访问Google服务|
+|(p) [Google访问助手](http://www.ggfwzs.com/)|需要设置主页且只能访问Google服务|
 |[SurfEasyVPN](https://www.surfeasy.com)| 500M流量|
 |[lantern](https://getlantern.org/zh_CN/)|500M流量|
 |[speedify](http://speedify.com/)|1G流量|
@@ -22,8 +22,8 @@ vpn|使用限制|
 |[devpn](https://devpn.info/)| 一小时更换一次密码<br>服务器以及协议上的限制|
 |[goldenkey](https://www.safasti.net/#download)|试用3天|
 |[Viscosity](https://www.sparklabs.com/viscosity/)|试用30天需要配置文件|
-|[(p) SetupVPN](https://setupvpn.com/)|提供免费服务器|
-|[(p) privatix](https://privatix.com/)|提供免费服务器|
+|(p) [SetupVPN](https://setupvpn.com/)|提供免费服务器|
+|(p) [privatix](https://privatix.com/)|提供免费服务器|
 |[whoer](https://whoer.net/en/vpn)|提供免费服务器|
 |[betternet](https://www.betternet.co/)|提供免费服务器|
 |[gatevpn](http://www.vpngate.net/cn/)|提供免费服务器并可自搭服务器|
@@ -31,7 +31,7 @@ vpn|使用限制|
 |[Cisco Anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|需要提供服务器账户|
 |[aoyouvpn](http://www.aoyouvpn.com/)|完全免费|
 |[opera](https://www.opera.com/zh-cn)|完全免费|
-|[(p) ininja Free Proxy](https://ininja.org)|完全免费|
+|(p) [ininja Free Proxy](https://ininja.org)|完全免费|
 |[psiphon](https://psiphon.ca/)|完全免费|
 
 
