@@ -19,7 +19,6 @@
 
 ## 可用站点
 
-* https://freessr.win
 * https://en.ss8.fun
 * https://52ssr.cn
 * https://newdoub.com
@@ -31,12 +30,13 @@
 
 ## 待定项
 
+* https://freessr.win
 * https://www.flyzy2005.com/fan-qiang/shadowsocks/free-ss-account/
 * https://biulink.xyz
 * http://www.ssrfx.com
 * http://www.vpn168.tk
 * https://pdf-lib.org/Home/Details/2638
-
+* https://github.com/ssstk/freess
 
 ## 镜像站点
 
