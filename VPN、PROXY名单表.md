@@ -11,6 +11,7 @@ vpn|使用限制|
 |[CactusVpn](https://www.cactusvpn.com)|付费|
 |[PlexVpn](https://www.plexvip.com/)|付费|
 |[ibvpn](https://www.ibvpn.com)|付费|
+|[Google访问助手](http://www.ggfwzs.com/)|需要设置主页且只能访问Google服务|
 |[SurfEasyVPN](https://www.surfeasy.com)| 500M流量|
 |[lantern](https://getlantern.org/zh_CN/)|500M流量|
 |[speedify](http://speedify.com/)|1G流量|
