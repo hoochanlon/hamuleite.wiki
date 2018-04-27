@@ -20,6 +20,7 @@ vpn|使用限制|
 |[speedify](http://speedify.com/)|1G流量|
 |[windscribe](https://chn.windscribe.com)|10G流量限制|
 |[devpn](https://devpn.info/)| 一小时更换一次密码<br>服务器以及协议上的限制|
+|(p) [Green-Hub-Proxy](https://github.com/pablocc1979/Green-Hub-Proxy)|一小时更换密码|
 |[goldenkey](https://www.safasti.net/#download)|试用3天|
 |[Viscosity](https://www.sparklabs.com/viscosity/)|试用30天需要配置文件|
 |(p) [SetupVPN](https://setupvpn.com/)|提供免费服务器|
