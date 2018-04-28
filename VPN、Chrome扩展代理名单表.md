@@ -31,7 +31,6 @@ vpn|使用限制|
 |[OpenVpn](https://www.techspot.com/downloads/5182-openvpn.html)|需要提供服务器与配置文件|
 |(p) [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)|需要有服务器支持并手动配置参数|
 |[Cisco Anyconnect](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html)|需要提供服务器账户|
-|[aoyouvpn](http://www.aoyouvpn.com/)|完全免费|
 |[opera](https://www.opera.com/zh-cn)|完全免费|
 |(p) [ininja Free Proxy](https://ininja.org)|完全免费|
 |[psiphon](https://psiphon.ca/)|完全免费|
