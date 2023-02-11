@@ -1,3 +1,5 @@
+<!--
+
 # ***w3-goto-world***
 
 [![blog](https://img.shields.io/badge/%F0%9F%94%97blog-hoochanlon-lightgrey.svg?longCache=true&style=flat-square)](https://hoochanlon.github.io/) [![hotmail](https://img.shields.io/badge/%F0%9F%93%A7hotmail-@邮箱联系-blue.svg?longCache=true&style=flat-square)](mailto:hoochanlon@outlook.com) [![telegram](https://img.shields.io/badge/telegram-:me-blue.svg?longCache=true&style=flat-square)](https://t.me/hoochanlon)
@@ -15,3 +17,5 @@
 在佛系期间，有时都在自问所做的这些到底是为了什么，得到了什么吗？其实，什么都没有，反倒还失去了许多 offer ；收到一些 **hotmail** 感谢信与 **telegram** 消息，这些让我打消删除存储库的念头，就此又开始重新着手维护这些项目。
 
 **尽管生活如此艰辛充满折磨，但愿一切会有好起来的那天，阳光总在风雨后！**
+
+-->
